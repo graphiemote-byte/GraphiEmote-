@@ -1,0 +1,16 @@
+# GraphiEmote
+
+> GraphiEmote is a full-service creative agency based in Khulna, Bangladesh, serving international clients remotely. Services: brand identity and logo design, packaging design, social media design, motion graphics and 2D animation, video editing and production, and online graphic design training. Founder and creative director: Samudra Biswas.
+
+## Services
+- [Logo Design & Brand Identity](https://graphiemote.vercel.app/services/logo-design-brand-identity): logos, colour systems, typography and brand guidelines.
+- [Packaging Design](https://graphiemote.vercel.app/services/packaging-design): boxes, labels, pouches and bottles with print-ready files.
+- [Social Media Design](https://graphiemote.vercel.app/services/social-media-design): post, carousel and ad creatives for Instagram, LinkedIn, Facebook and TikTok.
+- [Motion Graphics & 2D Animation](https://graphiemote.vercel.app/services/motion-graphics-2d-animation): logo animation, explainer videos and animated reels.
+- [Video Editing & Production](https://graphiemote.vercel.app/services/video-editing-production): reels, promos and product videos with captions.
+- [Online Graphic Design Course](https://graphiemote.vercel.app/services/graphic-design-course-bangladesh): 35 recorded classes from basic to advanced.
+
+## Contact
+- WhatsApp: +880 1889 669133
+- Email: graphiemote@gmail.com
+- Location: Khulna, Bangladesh (remote work worldwide)

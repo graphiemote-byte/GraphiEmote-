@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GraphiEmote | Full-Service Creative Agency: Brand, Motion & Video</title>
+<meta name="claude:search" content="GraphiEmote is a full-service creative agency offering brand identity, logo design, motion graphics, 2D animation, video production and creative education. Founded by Samudra Biswas, based in Khulna, Bangladesh, serving clients locally and remotely.">
+<meta name="description" content="GraphiEmote is a full-service creative agency for international clients: brand identity, logo design, motion graphics, 2D animation and video editing.">
+<meta name="keywords" content="creative agency, brand identity design, logo design, motion graphics, 2D animation, video editing, online graphic design course">
+<meta property="og:title" content="GraphiEmote | Full-Service Creative Agency">
+<meta property="og:description" content="GraphiEmote is a full-service creative agency for international clients: brand identity, logo design, motion graphics, 2D animation and video editing.">
+<meta property="og:url" content="https://graphiemote.vercel.app/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://graphiemote.vercel.app/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "GraphiEmote", "url": "https://graphiemote.vercel.app/", "telephone": "+8801889669133", "email": "graphiemote@gmail.com", "description": "Full-service creative agency for international clients: brand identity, logo design, motion graphics, 2D animation, video editing and online graphic design training.", "address": {"@type": "PostalAddress", "addressLocality": "Khulna", "addressCountry": "BD"}, "areaServed": "Worldwide", "sameAs": ["https://www.facebook.com/GraphiEmote/", "https://www.instagram.com/graphi_emote/", "https://www.linkedin.com/in/samudra-biswas/", "https://www.behance.net/samudrabiswas"]}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --soft: #f6f7fa;
+    --ink: #0f1115;
+    --muted: #5b6170;
+    --line: #e7e9ef;
+    --grad: linear-gradient(90deg, #1d6fe0, #7c4dff 50%, #e11d74);
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+  section { padding: 72px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .soft { background: var(--soft); }
+  .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 12px; }
+  h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; }
+  h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 700; margin-bottom: 10px; }
+  .lead { color: var(--muted); max-width: 620px; font-size: 17px; }
+  .grad-text {
+    background: var(--grad); background-size: 200% auto;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(255,255,255,.9); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+  .logo-sm { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; }
+  .brand b { font-weight: 800; }
+  .brand b span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nav ul { display: flex; gap: 22px; list-style: none; font-size: 14px; color: var(--muted); }
+  .nav ul a { position: relative; transition: color .2s; }
+  .nav ul a::after {
+    content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+    background: var(--grad); transition: width .3s ease;
+  }
+  .nav ul a:hover { color: var(--ink); }
+  .nav ul a:hover::after { width: 100%; }
+
+  /* Buttons */
+  .btns { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 15px;
+    border: 1px solid var(--ink); transition: transform .2s ease, background .2s, color .2s;
+  }
+  .btn.solid { background: var(--ink); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.solid:hover { background: #26292f; }
+  .btn.ghost:hover { background: var(--ink); color: #fff; }
+
+  /* Hero */
+  .hero { padding: 88px 0 80px; }
+  .hero-logo {
+    width: 88px; height: 88px; border-radius: 50%; object-fit: cover;
+    margin-bottom: 26px; box-shadow: 0 10px 30px rgba(124,77,255,.16);
+  }
+  .badge {
+    display: inline-block; font-size: 13px; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; margin-bottom: 22px;
+  }
+  .hero h1 { font-size: clamp(38px, 6.6vw, 66px); font-weight: 800; max-width: 860px; }
+  .hero h1 em { font-style: normal; animation: shimmer 6s linear infinite; }
+  .hero p { margin-top: 20px; font-size: 18px; color: var(--muted); max-width: 600px; }
+  .meta { margin-top: 44px; display: flex; gap: 40px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+  .meta strong { display: block; color: var(--ink); font-size: 18px; font-weight: 700; }
+
+  /* Cards */
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
+  .card {
+    background: var(--bg); border: 1px solid var(--line); border-radius: 16px;
+    overflow: hidden; display: block;
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(15,17,21,.09); border-color: #d9dce5; }
+  .tile { position: relative; overflow: hidden; background: var(--soft); }
+  .tile img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .6s ease; }
+  .card:hover .tile img { transform: scale(1.05); }
+  .brand-tile { aspect-ratio: 4 / 3; }
+  .reel-tile { aspect-ratio: 4 / 5; background: #0f1115; }
+  .play {
+    position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px;
+    border-radius: 50%; background: rgba(255,255,255,.92); display: grid; place-items: center;
+    color: #111; font-size: 16px; box-shadow: 0 6px 18px rgba(0,0,0,.2);
+    transition: transform .3s ease;
+  }
+  .card:hover .play { transform: scale(1.1); }
+  .info { padding: 16px 18px 18px; }
+  .info h3 { font-size: 16px; font-weight: 700; }
+  .info p { font-size: 14px; color: var(--muted); margin-top: 3px; }
+  .tag {
+    display: inline-block; margin-top: 10px; font-size: 12px; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px;
+  }
+
+  /* Services */
+  .services { margin-top: 36px; border-top: 1px solid var(--line); }
+  .service {
+    display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: start;
+    padding: 22px 0; border-bottom: 1px solid var(--line);
+    transition: padding-left .3s ease;
+  }
+  .service:hover { padding-left: 8px; }
+  .service .n { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 3px; }
+  .service h3 { font-size: 18px; font-weight: 700; }
+  .service p { color: var(--muted); font-size: 15px; margin-top: 4px; }
+
+  /* About */
+  .about { display: grid; gap: 40px; grid-template-columns: 1.1fr 1fr; align-items: start; }
+  .about p { color: var(--muted); margin-bottom: 14px; font-size: 16px; }
+  .facts { display: grid; gap: 12px; }
+  .fact { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .fact strong { display: block; font-size: 15px; }
+  .fact span { color: var(--muted); font-size: 14px; }
+
+  /* Contact */
+  .email-big { font-size: clamp(22px, 3.4vw, 34px); font-weight: 700; margin-top: 8px; word-break: break-word; }
+  .email-big a { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .contact-links a {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+    padding: 11px 16px; font-size: 15px; font-weight: 500; transition: transform .2s, border-color .2s;
+  }
+  .contact-links a:hover { transform: translateY(-2px); border-color: var(--ink); }
+  .contact-links svg { width: 18px; height: 18px; flex: none; }
+
+  footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .footer-logo { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; vertical-align: middle; margin-right: 8px; }
+
+  /* Motion */
+  @keyframes shimmer { to { background-position: 200% center; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .hero-logo { animation: rise .7s ease both, float 6s ease-in-out 1s infinite; }
+  .hero .badge, .hero h1, .hero p, .meta, .btns { animation: rise .8s ease both; }
+  .hero h1 { animation-delay: .12s; }
+  .hero p { animation-delay: .22s; }
+  .btns { animation-delay: .32s; }
+  .meta { animation-delay: .42s; }
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .js .grid .reveal:nth-child(2) { transition-delay: .08s; }
+  .js .grid .reveal:nth-child(3) { transition-delay: .16s; }
+  .js .grid .reveal:nth-child(4) { transition-delay: .08s; }
+  .js .grid .reveal:nth-child(5) { transition-delay: .16s; }
+  .js .grid .reveal:nth-child(6) { transition-delay: .24s; }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .about { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 760px) {
+    section { padding: 56px 0; }
+    .hero { padding: 64px 0 56px; }
+    .nav ul { gap: 14px; font-size: 13px; }
+  }
+  @media (max-width: 520px) {
+    .nav { height: auto; padding: 14px 0; flex-direction: column; align-items: flex-start; }
+    .grid { gap: 12px; }
+    .info h3 { font-size: 14px; }
+    .info p { display: none; }
+    .play { width: 42px; height: 42px; margin: -21px 0 0 -21px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+
+  /* Background motion layer */
+  section, .hero { position: relative; overflow: hidden; }
+  .wrap { position: relative; z-index: 1; }
+  .deco { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+  .deco::after {
+    content: ""; position: absolute; inset: 0; opacity: .05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .blob {
+    position: absolute; border-radius: 50%; filter: blur(80px); opacity: .32;
+    animation: drift 18s ease-in-out infinite;
+  }
+  .b1 { width: 460px; height: 460px; background: #1d6fe0; top: -160px; left: -120px; }
+  .b2 { width: 420px; height: 420px; background: #7c4dff; top: 8%; right: -140px; animation-duration: 22s; animation-delay: -6s; }
+  .b3 { width: 380px; height: 380px; background: #e11d74; bottom: -180px; left: 38%; animation-duration: 20s; animation-delay: -11s; }
+  @keyframes drift {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(50px, -36px) scale(1.09); }
+  }
+  .wave { position: absolute; left: 0; bottom: 8%; width: 100%; height: 42%; }
+  .wave path {
+    stroke-dasharray: .18 .82; stroke-dashoffset: 0;
+    animation: flow 14s linear infinite;
+  }
+  @keyframes flow { to { stroke-dashoffset: -1; } }
+  .ring {
+    position: absolute; border-radius: 50%; border: 1px solid rgba(124,77,255,.22);
+    animation: breathe 7s ease-in-out infinite;
+  }
+  .r1 { width: 360px; height: 360px; top: 12%; right: 7%; }
+  .r2 { width: 200px; height: 200px; bottom: 14%; left: 6%; animation-delay: -2.5s; border-color: rgba(29,111,224,.2); }
+  @keyframes breathe {
+    0%, 100% { transform: scale(.94); opacity: .5; }
+    50% { transform: scale(1.04); opacity: 1; }
+  }
+  .dot {
+    position: absolute; width: 9px; height: 9px; border-radius: 50%;
+    background: linear-gradient(135deg, #1d6fe0, #e11d74); opacity: .45;
+    animation: bob 9s ease-in-out infinite;
+  }
+  .d1 { top: 22%; left: 18%; }
+  .d2 { top: 62%; right: 22%; width: 6px; height: 6px; animation-delay: -3s; }
+  .d3 { top: 34%; right: 40%; width: 12px; height: 12px; animation-delay: -5s; opacity: .3; }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+
+  /* ===== Finishing pass ===== */
+  :root { --ease: cubic-bezier(.22,1,.36,1); }
+  section { padding: 64px 0; }
+  .hero { padding: 72px 0 64px; }
+  .btns { margin-top: 28px; }
+  .meta { margin-top: 36px; }
+  .grid { gap: 18px; margin-top: 32px; }
+  .services { margin-top: 28px; }
+  .service { padding: 18px 0; }
+  .about { gap: 32px; }
+  footer { padding: 20px 0; }
+
+  /* Rotating logo ring */
+  .logo-orbit { position: relative; width: 112px; height: 112px; margin-bottom: 24px; animation: rise .9s var(--ease) both; }
+  .logo-orbit.sm { width: 40px; height: 40px; margin: 0; flex: none; animation: none; }
+  .logo-orbit img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .orbit-ring { animation: spin 16s linear infinite; }
+  .logo-orbit.sm .orbit-ring { animation-duration: 10s; }
+  .orbit-core { z-index: 1; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Eyebrow line draw */
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+  .eyebrow::before { content: ""; width: 24px; height: 2px; background: var(--grad); border-radius: 2px; transform-origin: left center; transition: transform .9s var(--ease); }
+  .js .eyebrow::before { transform: scaleX(0); }
+  .js .eyebrow.in::before { transform: scaleX(1); }
+
+  /* Refined reveal: lift, scale and de-blur together */
+  @keyframes rise { from { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+  .hero .badge, .hero h1, .hero p, .meta, .btns { animation-duration: 1s; }
+  .js .reveal { opacity: 0; transform: translate3d(0, 28px, 0) scale(.98); filter: blur(6px); transition: opacity .9s var(--ease), transform .9s var(--ease), filter .9s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; filter: none; }
+  .js .card.reveal.in:hover { transform: translateY(-4px); }
+  .js .service.reveal.in:hover { transform: none; }
+  .js .service.reveal { transform: translate3d(-18px, 0, 0); }
+  .js .service.reveal.in { transform: none; }
+
+  /* Interactions */
+  .card { transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .5s; }
+  .tile img { transition: transform 1.1s var(--ease); }
+  .btn { transition: transform .45s var(--ease), background .3s, color .3s; }
+  .btn:active, .contact-links a:active { transform: scale(.97); }
+  .play { transition: transform .5s var(--ease); }
+  .play::after {
+    content: ""; position: absolute; inset: -1px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.85); animation: ripple 2.6s var(--ease) infinite;
+  }
+  @keyframes ripple { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.9); opacity: 0; } }
+  .service { transition: padding-left .5s var(--ease), background .4s; }
+  .service:hover { padding-left: 10px; }
+
+  @media (max-width: 760px) {
+    section { padding: 48px 0; }
+    .hero { padding: 56px 0 48px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .orbit-ring, .play::after, .blob, .ring, .dot, .wave path { animation: none !important; }
+    .js .reveal, .js .eyebrow::before { opacity: 1; transform: none; filter: none; }
+    .js .eyebrow::before { transform: none; }
+  }
+
+  /* About portrait */
+  .portrait { aspect-ratio: 1 / 1; max-width: 320px; border-radius: 20px; background: var(--soft); overflow: hidden; margin-bottom: 24px; }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; mix-blend-mode: multiply; transition: transform 1.1s var(--ease); }
+  .portrait:hover img { transform: scale(1.03); }
+
+  /* Full-poster covers: show the whole artwork, no cropping */
+  .tile.poster { background: #0b0d12; }
+  .tile.poster img { object-fit: contain; }
+
+  /* Covers fill the whole project box: posters are 9:16, so the reel box matches */
+  .reel-tile { aspect-ratio: 9 / 16; }
+  .tile.poster img { object-fit: cover; object-position: center top; }
+  .tile.poster { background: #0b0d12; }
+
+  /* ===== Full-width layout ===== */
+  .wrap { width: 100%; max-width: none; margin-inline: 0; padding-inline: clamp(20px, 4.5vw, 110px); }
+  section { padding: clamp(64px, 8vw, 128px) 0; }
+  .hero { padding: clamp(72px, 9vw, 140px) 0 clamp(64px, 7vw, 110px); }
+  .hero h1 { max-width: none; font-size: clamp(44px, 7.6vw, 128px); line-height: 1.02; }
+  .hero p { max-width: 760px; font-size: clamp(18px, 1.4vw, 22px); }
+  .meta { gap: clamp(32px, 5vw, 104px); }
+  .lead { max-width: 760px; font-size: clamp(17px, 1.3vw, 20px); }
+  h2 { font-size: clamp(34px, 4.2vw, 64px); }
+  .nav { height: 76px; }
+  .brand { font-size: 20px; }
+  .nav ul { gap: clamp(20px, 2.6vw, 44px); font-size: 15px; }
+  footer .wrap { padding-block: 0; }
+  .email-big { font-size: clamp(30px, 4.6vw, 72px); }
+
+  @media (min-width: 901px) {
+    .grid { grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2vw, 36px); }
+    .about { grid-template-columns: 1fr 1fr; gap: clamp(48px, 7vw, 150px); align-items: center; }
+    .service { grid-template-columns: clamp(64px, 6vw, 110px) 1fr; padding: clamp(26px, 2.6vw, 40px) 0; }
+    .service > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 110px); align-items: baseline; }
+    .service h3 { font-size: clamp(20px, 1.8vw, 28px); }
+    .service p { margin-top: 0; font-size: 16px; }
+    .facts { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 1600px) {
+    .grid { gap: 36px; }
+    .info { padding: 22px 26px 26px; }
+    .info h3 { font-size: 19px; }
+    .info p { font-size: 15px; }
+  }
+
+  /* ===== Course section ===== */
+  .course-head { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(40px, 6vw, 120px); align-items: end; }
+  .course-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .course-stats > div { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; }
+  .course-stats strong { display: block; font-size: clamp(20px, 2vw, 28px); font-weight: 800; letter-spacing: -0.02em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .course-stats span { display: block; margin-top: 6px; font-size: 14px; color: var(--muted); }
+  .course-sub { margin-top: clamp(48px, 6vw, 80px); }
+  .day-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; margin-top: 18px; }
+  .day {
+    position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
+    min-height: 124px; padding: 18px 20px; border-radius: 16px;
+    background: var(--bg); border: 1px solid var(--line); overflow: hidden;
+    transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .5s;
+  }
+  .day::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+    background: var(--grad); transform: scaleY(0); transform-origin: top; transition: transform .6s var(--ease);
+  }
+  .day:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(15,17,21,.08); border-color: #d9dce5; }
+  .day:hover::before { transform: scaleY(1); }
+  .day-n { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+  .day-go { font-size: 13px; color: var(--muted); transition: color .3s; }
+  .day:hover .day-go { color: var(--ink); }
+  @media (max-width: 900px) {
+    .course-head { grid-template-columns: 1fr; }
+    .course-stats { grid-template-columns: 1fr; }
+  }
+
+  /* ===== Mobile pass ===== */
+  body { overflow-x: clip; }
+  @media (max-width: 760px) {
+    /* header: solid, two tidy rows (brand, then a scrollable nav strip) */
+    header { background: #ffffff; backdrop-filter: none; }
+    .nav { height: auto; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 0 10px; }
+    .brand { font-size: 17px; }
+    .logo-sm, .logo-orbit.sm { width: 36px; height: 36px; }
+    .nav ul {
+      width: 100%; gap: 22px; font-size: 14px; overflow-x: auto; white-space: nowrap;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px;
+    }
+    .nav ul::-webkit-scrollbar { display: none; }
+    .nav ul li { flex: none; }
+    .nav ul a::after { bottom: -3px; }
+
+    /* type scale */
+    .hero { padding: 40px 0 44px; }
+    .hero-logo, .logo-orbit:not(.sm) { width: 96px; height: 96px; margin-bottom: 22px; }
+    .hero h1 { font-size: clamp(36px, 10.5vw, 46px); line-height: 1.06; }
+    .hero p { font-size: 17px; margin-top: 16px; }
+    h2 { font-size: clamp(28px, 8vw, 36px); }
+    .lead { font-size: 16px; }
+    section { padding: 52px 0; }
+
+    /* buttons and links: full width and easy to tap */
+    .btns { flex-direction: column; gap: 10px; }
+    .btns .btn { width: 100%; justify-content: center; padding: 14px 18px; }
+    .meta { gap: 22px 28px; margin-top: 28px; }
+    .meta strong { font-size: 16px; }
+    .contact-links { flex-direction: column; }
+    .contact-links a { width: 100%; justify-content: center; padding: 14px 16px; }
+    .email-big { font-size: 24px; }
+
+    /* grids */
+    .grid { gap: 12px; margin-top: 24px; }
+    .info { padding: 12px 14px 14px; }
+    .info h3 { font-size: 14px; line-height: 1.3; }
+    .tag { margin-top: 8px; font-size: 11px; }
+    .day-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .day { min-height: 100px; padding: 14px 14px; }
+    .day-n { font-size: 17px; }
+    .day-go { font-size: 12px; }
+    .course-stats > div { padding: 16px 18px; }
+    .services { margin-top: 20px; }
+    .service { grid-template-columns: 40px 1fr; gap: 12px; padding: 18px 0; }
+    .service h3 { font-size: 16px; }
+    .service p { font-size: 14px; }
+    .about { gap: 28px; }
+    .portrait { max-width: 260px; }
+    .fact { padding: 16px 18px; }
+    .facts { gap: 10px; }
+    footer .wrap { flex-direction: column; align-items: flex-start; gap: 6px; }
+  }
+  @media (max-width: 360px) {
+    .grid { grid-template-columns: 1fr; }
+    .day-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ===== Mobile header fix ===== */
+  @media (max-width: 760px) {
+    .nav { padding: 12px 20px 12px; height: auto; flex-direction: column; align-items: stretch; gap: 10px; }
+    .brand { justify-content: flex-start; }
+    .nav ul {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      width: 100%; overflow: visible; white-space: normal; font-size: 13px;
+    }
+    .nav ul li { flex: none; }
+    .nav ul li a {
+      display: block; text-align: center; padding: 8px 4px; line-height: 1.2;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--bg);
+    }
+    .nav ul a::after { display: none; }
+    .nav ul a:hover { border-color: var(--ink); color: var(--ink); }
+    html { scroll-padding-top: 170px; }
+  }
+
+  /* ===== Achievements ===== */
+  .gallery {
+    display: grid; grid-template-columns: 1.3fr 1fr 1fr; grid-template-rows: repeat(3, clamp(180px, 19vw, 260px));
+    gap: 16px; margin-top: 36px;
+  }
+  .gallery figure { margin: 0; min-height: 0; }
+  .gallery figure:first-child { grid-column: 1; grid-row: 1 / 4; }
+  .zoom {
+    display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 16px;
+    overflow: hidden; cursor: zoom-in; background: var(--soft);
+  }
+  .zoom img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease); }
+  .zoom:hover img { transform: scale(1.05); }
+  .ach-sub { margin-top: clamp(56px, 6vw, 88px); }
+  .docs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 24px; }
+  .doc {
+    display: flex; flex-direction: column; text-align: left; padding: 12px; cursor: zoom-in;
+    background: var(--soft); border: 1px solid var(--line); border-radius: 16px;
+    transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .5s;
+    font: inherit; color: inherit;
+  }
+  .doc:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(15,17,21,.08); border-color: #d9dce5; }
+  .doc img { width: 100%; height: 300px; object-fit: contain; background: #fff; border-radius: 10px; }
+  .doc-t { display: block; margin-top: 14px; padding: 0 4px; font-size: 15px; font-weight: 700; }
+  .doc-m { display: block; margin-top: 4px; padding: 0 4px 4px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center;
+    background: rgba(10,12,16,.9); padding: 24px; opacity: 0; pointer-events: none; transition: opacity .35s ease;
+    cursor: zoom-out;
+  }
+  .lightbox.open { opacity: 1; pointer-events: auto; }
+  .lightbox img { max-width: 100%; max-height: 92vh; object-fit: contain; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.4); transform: scale(.96); transition: transform .45s var(--ease); }
+  .lightbox.open img { transform: none; }
+  .lb-close {
+    position: absolute; top: 16px; right: 18px; width: 44px; height: 44px; border-radius: 50%;
+    border: 0; background: #fff; color: #111; font-size: 26px; line-height: 1; cursor: pointer;
+  }
+
+  @media (max-width: 1100px) {
+    .docs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 760px) {
+    .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-rows: 150px; gap: 10px; margin-top: 24px; }
+    .gallery figure:first-child { grid-column: 1 / -1; grid-row: auto; }
+    .gallery figure:first-child { grid-row: span 2; }
+    .zoom { border-radius: 12px; }
+    .docs { grid-template-columns: 1fr; gap: 14px; }
+    .doc img { height: 340px; }
+  }
+
+  /* Gallery: show every photo in full, at its own proportions (no cropping) */
+  .gallery { display: block; columns: 3; column-gap: 16px; margin-top: 36px; }
+  .gallery figure { break-inside: avoid; margin: 0 0 16px; }
+  .gallery figure:first-child { grid-column: auto; grid-row: auto; }
+  .zoom { height: auto; border-radius: 14px; background: var(--soft); }
+  .zoom img { height: auto; object-fit: initial; }
+  @media (max-width: 1000px) {
+    .gallery { columns: 2; }
+  }
+  @media (max-width: 760px) {
+    .gallery { columns: 2; column-gap: 10px; margin-top: 24px; }
+    .gallery figure { margin: 0 0 10px; }
+    .gallery figure:first-child { grid-row: auto; }
+    .zoom { border-radius: 10px; }
+  }
+  @media (max-width: 420px) {
+    .gallery { columns: 1; }
+  }
+
+  /* ===== Achievements v2 ===== */
+  #achievements { background: var(--bg); }
+  .ach-label { margin-top: clamp(44px, 5vw, 72px); margin-bottom: 18px; }
+  .ach-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.4vw, 20px); }
+  .ach-photo { display: block; padding: 0; border: 0; background: var(--soft); border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 3; cursor: zoom-in; }
+  .ach-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease); }
+  .ach-photo:hover img { transform: scale(1.05); }
+  .ach-docs { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 1.6vw, 24px); }
+  .ach-doc { display: flex; flex-direction: column; text-align: left; padding: 14px; cursor: zoom-in; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; color: var(--ink); transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .5s; }
+  .ach-doc:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(15,17,21,.09); border-color: #d9dce5; }
+  .ach-tag { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 2px 2px 10px; }
+  .ach-thumb { display: block; aspect-ratio: 1 / 1.41; background: var(--soft); border-radius: 10px; overflow: hidden; }
+  .ach-thumb img { width: 100%; height: 100%; object-fit: contain; background: #fff; display: block; }
+  .ach-title { font-weight: 700; font-size: 15px; line-height: 1.3; margin-top: 14px; }
+  .ach-sub { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+  .zoom-lb { position: fixed; inset: 0; z-index: 100; background: rgba(10,12,16,.94); display: flex; align-items: center; justify-content: center; padding: 28px; }
+  .zoom-lb[hidden] { display: none; }
+  .zoom-lb img { max-width: 100%; max-height: 92vh; object-fit: contain; border-radius: 10px; }
+  .zoom-close { position: absolute; top: 14px; right: 18px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; }
+  .zoom-close:hover { background: rgba(255,255,255,.26); }
+  @media (max-width: 1100px) { .ach-docs { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 760px) {
+    .ach-photos { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .ach-docs { grid-template-columns: 1fr; gap: 14px; }
+    .ach-thumb { aspect-ratio: 1 / 1.25; }
+    .zoom-lb { padding: 16px; }
+  }
+
+  /* Wide banner photo inside the teaching grid */
+  .ach-photo.ach-wide { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+
+  /* Show every training photo in full, centred in its frame */
+  .ach-photo { background: var(--soft); display: flex; align-items: center; justify-content: center; }
+  .ach-photo img { object-fit: contain; object-position: center; background: var(--soft); }
+  .ach-photo:hover img { transform: none; }
+  .ach-photo.ach-wide { aspect-ratio: 16 / 9; }
+
+  /* Training photos: one consistent size, four per row, the last row centred */
+  .ach-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+  .ach-photos .ach-photo,
+  .ach-photos .ach-photo.ach-wide { flex: 0 0 calc((100% - 54px) / 4); width: calc((100% - 54px) / 4); aspect-ratio: 4 / 3; }
+  @media (max-width: 1100px) {
+    .ach-photos .ach-photo,
+    .ach-photos .ach-photo.ach-wide { flex-basis: calc((100% - 18px) / 2); width: calc((100% - 18px) / 2); }
+  }
+  @media (max-width: 760px) {
+    .ach-photos { gap: 10px; }
+    .ach-photos .ach-photo,
+    .ach-photos .ach-photo.ach-wide { flex-basis: calc((100% - 10px) / 2); width: calc((100% - 10px) / 2); aspect-ratio: 4 / 3; }
+  }
+
+  /* Gallery: every photo keeps its own shape, rows fill the width, nothing is cropped */
+  .ach-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .ach-photos .ach-photo,
+  .ach-photos .ach-photo.ach-wide {
+    flex: var(--r) 1 0; width: auto; height: auto;
+    flex-basis: calc(var(--r) * 230px);
+    aspect-ratio: var(--r);
+    padding: 0; border-radius: 14px; overflow: hidden; background: var(--soft);
+  }
+  .ach-photos .ach-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ach-photos .ach-photo:hover img { transform: scale(1.03); }
+  @media (max-width: 1100px) {
+    .ach-photos .ach-photo, .ach-photos .ach-photo.ach-wide { flex-basis: calc(var(--r) * 200px); }
+  }
+  @media (max-width: 760px) {
+    .ach-photos { gap: 8px; }
+    .ach-photos .ach-photo, .ach-photos .ach-photo.ach-wide { flex-basis: calc(var(--r) * 150px); }
+  }
+
+  /* Justified rows: each row fills the full width, the last row too, with no empty space */
+  .ach-photos.js-justified { display: block; }
+  .ach-row { display: flex; gap: 14px; margin-bottom: 14px; }
+  .ach-row:last-child { margin-bottom: 0; }
+  .ach-photos.js-justified .ach-photo { flex: 0 0 auto; aspect-ratio: auto; margin: 0; }
+  @media (max-width: 760px) { .ach-row { gap: 8px; } .ach-row { margin-bottom: 8px; } }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand"><span class="logo-orbit sm"><img loading="lazy" decoding="async" class="orbit-ring" src="images/img-01.webp" alt=""><img class="orbit-core" src="images/img-02.webp" alt="GraphiEmote logo"></span><b>Graphi<span>Emote</span></b></a>
+    <nav>
+      <ul>
+        <li><a href="#brand">Brand</a></li>
+        <li><a href="#motion">Motion</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#course">Course</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#why">Why us</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="deco" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <svg class="wave" viewBox="0 0 1200 300" preserveAspectRatio="none"><path pathLength="1" d="M0 180 C 200 60, 400 280, 600 170 S 1000 60, 1200 170" fill="none" stroke="#7c4dff" stroke-opacity=".35" stroke-width="2"/></svg>
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+        <div class="wrap">
+      <div class="logo-orbit"><img loading="lazy" decoding="async" class="orbit-ring" src="images/img-01.webp" alt=""><img class="orbit-core" src="images/img-02.webp" alt="GraphiEmote logo"></div>
+      <span class="badge">Full-service creative agency · Brand, motion &amp; video</span>
+      <h1>Design that builds trust <em class="grad-text">&amp; moves your audience.</em></h1>
+      <p>GraphiEmote is a full-service creative agency working with clients worldwide. We build brand identities, motion graphics and video content that make businesses clear, credible and memorable.</p>
+      <div class="btns">
+        <a href="#brand" class="btn solid">View work</a>
+        <a href="#contact" class="btn ghost">Get in touch</a>
+      </div>
+      <div class="meta">
+        <div><strong>Brand</strong>Identity &amp; logo systems</div>
+        <div><strong>Motion &amp; video</strong>Reels, 2D &amp; explainers</div>
+        <div><strong>Education</strong>Creative training programs</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="brand" class="soft">
+    <div class="deco" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <svg class="wave" viewBox="0 0 1200 300" preserveAspectRatio="none"><path pathLength="1" d="M0 180 C 200 60, 400 280, 600 170 S 1000 60, 1200 170" fill="none" stroke="#7c4dff" stroke-opacity=".35" stroke-width="2"/></svg>
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+        <div class="wrap">
+      <div class="eyebrow reveal">Selected work</div>
+      <h2 class="reveal">Brand identity &amp; logos</h2>
+      <p class="lead reveal">Logo systems and brand projects across manufacturing, construction, agro, media and health.</p>
+
+      <div class="grid">
+        <a class="card reveal" href="https://www.behance.net/gallery/252152731/Lumina-Media" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-lumina.webp" alt="Lumina Media logo"></div>
+          <div class="info"><h3>Lumina Media</h3><p>Media brand logo and identity</p><span class="tag">Logo design</span></div>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-valor.webp" alt="Valor Steel and Iron logo guide"></div>
+          <div class="info"><h3>Valor Steel &amp; Iron</h3><p>Logo and brand guide</p><span class="tag">Logo design</span></div>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-vertex.webp" alt="Vertex Build logo"></div>
+          <div class="info"><h3>Vertex Build</h3><p>Construction company identity</p><span class="tag">Logo design</span></div>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-jashore.webp" alt="Jashore Agro Processing logo"></div>
+          <div class="info"><h3>Jashore Agro Processing</h3><p>From soil to shelf</p><span class="tag">Logo design</span></div>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-vijon.webp" alt="Vi-Jon brand identity"></div>
+          <div class="info"><h3>Vi-Jon Brand Identity</h3><p>Health &amp; beauty manufacturing</p><span class="tag">Brand identity</span></div>
+        </a>
+        <a class="card reveal" href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener">
+          <div class="tile brand-tile"><img loading="lazy" decoding="async" src="images/brand-surefix.webp" alt="SureFix Building Services brand portfolio"></div>
+          <div class="info"><h3>SureFix Building Services</h3><p>Brand portfolio, part 01</p><span class="tag">Brand identity</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="motion">
+    <div class="deco" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <svg class="wave" viewBox="0 0 1200 300" preserveAspectRatio="none"><path pathLength="1" d="M0 180 C 200 60, 400 280, 600 170 S 1000 60, 1200 170" fill="none" stroke="#7c4dff" stroke-opacity=".35" stroke-width="2"/></svg>
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+        <div class="wrap">
+      <div class="eyebrow reveal">Motion &amp; video</div>
+      <h2 class="reveal">Reels &amp; short films</h2>
+      <p class="lead reveal">Short-form storytelling, promotional reels and animated series made for social audiences.</p>
+
+      <div class="grid">
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile"><img loading="lazy" decoding="async" src="images/img-09.webp" alt="Sweet Love Story reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>Sweet Love Story</h3><p>Animated series, parts 6 to 10</p><span class="tag">Animation</span></div>
+        </a>
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile poster"><img loading="lazy" decoding="async" src="images/img-10.webp" alt="Project Smriti reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>Project: Smriti</h3><p>Story-driven short film</p><span class="tag">Short film</span></div>
+        </a>
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile"><img loading="lazy" decoding="async" src="images/img-11.webp" alt="The Last Human reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>The Last Human</h3><p>Sci-fi animated reel</p><span class="tag">Animation</span></div>
+        </a>
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile poster"><img loading="lazy" decoding="async" src="images/img-12.webp" alt="Project Zero reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>Project Zero</h3><p>Sci-fi short reel</p><span class="tag">Short film</span></div>
+        </a>
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile poster"><img loading="lazy" decoding="async" src="images/img-13.webp" alt="Believe in Yourself reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>Believe in Yourself</h3><p>Motivational explainer reel</p><span class="tag">Explainer</span></div>
+        </a>
+        <a class="card reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener">
+          <div class="tile reel-tile poster"><img loading="lazy" decoding="async" src="images/img-14.webp" alt="Solar electricity awareness reel"><span class="play">&#9654;</span></div>
+          <div class="info"><h3>Solar Electricity Awareness</h3><p>Educational promo reel</p><span class="tag">Explainer</span></div>
+        </a>
+      </div>
+
+      <div class="btns reveal" style="margin-top:36px">
+        <a href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener" class="btn ghost">All reels on Facebook</a>
+        <a href="https://www.instagram.com/graphi_emote/" target="_blank" rel="noopener" class="btn ghost">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="soft">
+    <div class="wrap">
+      <div class="eyebrow reveal">Capabilities</div>
+      <h2 class="reveal">What we do</h2>
+      <p class="lead reveal">One partner for the full creative cycle: strategy, identity, content, motion and training, delivered under one roof.</p>
+
+      <div class="services">
+        <div class="service reveal"><div class="n">01</div><div><h3>Brand identity &amp; logo design</h3><p>Logos, colour systems, typography and brand guidelines that work across print and digital.</p></div></div>
+        <div class="service reveal"><div class="n">02</div><div><h3>Motion graphics &amp; 2D animation</h3><p>Logo animations, explainers and animated characters that bring your brand to life.</p></div></div>
+        <div class="service reveal"><div class="n">03</div><div><h3>Video editing</h3><p>Reels, promos and social video, cut, colour-graded and captioned for the platform.</p></div></div>
+        <div class="service reveal"><div class="n">04</div><div><h3>Packaging &amp; social media design</h3><p>Product packaging, ad creatives and social content that stay consistent with your identity.</p></div></div>
+        <div class="service reveal"><div class="n">05</div><div><h3>Design education</h3><p>Graphic design and motion training for beginners and working professionals.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="course" class="soft">
+    <div class="deco" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+    <div class="wrap">
+      <div class="course-head">
+        <div>
+          <div class="eyebrow reveal">Course</div>
+          <h2 class="reveal">Graphic Design: Basic to Advanced</h2>
+          <p class="lead reveal">A complete, step-by-step course that takes you from your first tool to advanced, client-ready design. Every class is a recorded video lesson you can follow at your own pace.</p>
+          <div class="btns reveal">
+            <a href="https://wa.me/8801889669133" target="_blank" rel="noopener" class="btn solid">Enroll on WhatsApp</a>
+            <a href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener" class="btn ghost">Watch class videos</a>
+          </div>
+        </div>
+        <div class="course-stats reveal">
+          <div><strong>35</strong><span>Recorded classes</span></div>
+          <div><strong>Basic &rarr; Advanced</strong><span>A clear learning path</span></div>
+          <div><strong>Hands-on</strong><span>Practice with real design tools</span></div>
+        </div>
+      </div>
+
+      <div class="eyebrow reveal course-sub">Class list</div>
+      <div class="day-grid">
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 01</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 02</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 03</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 04</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 05</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 06</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 07</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 08</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 09</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 10</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 11</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 12</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 14</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 15</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 16</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 17</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 18</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 19</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 20</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 21</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 22</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 23</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 24</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 25</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 26</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 27</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 28</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 29</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 30</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 31</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 32</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 33</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 34</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+        <a class="day reveal" href="https://www.facebook.com/GraphiEmote/reels/" target="_blank" rel="noopener"><span class="day-n">Day 35</span><span class="day-go">Watch on Facebook &rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow reveal">Services</div>
+      <h2 class="reveal">Explore each service</h2>
+      <p class="lead reveal">Detailed pages for every service, with what's included, our process and answers to common questions.</p>
+      <div class="btns reveal">
+        <a class="btn ghost" href="/services/logo-design-brand-identity">Logo Design &amp; Brand Identity</a>
+        <a class="btn ghost" href="/services/motion-graphics-2d-animation">Motion Graphics &amp; 2D Animation</a>
+        <a class="btn ghost" href="/services/video-editing-production">Video Editing &amp; Production</a>
+        <a class="btn ghost" href="/services/packaging-design">Packaging Design</a>
+        <a class="btn ghost" href="/services/social-media-design">Social Media Design</a>
+        <a class="btn ghost" href="/services/graphic-design-course-bangladesh">Online Graphic Design Course</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="eyebrow reveal">Why global brands work with us</div>
+      <h2 class="reveal">Built for international clients</h2>
+      <p class="lead reveal">Remote-first, English-speaking and organised for global deadlines, so distance is never the problem.</p>
+      <div class="services">
+        <div class="service reveal"><div class="n">01</div><div><h3>Remote-first workflow</h3><p>Briefs, reviews and final files shared online, with clear milestones and version control.</p></div></div>
+        <div class="service reveal"><div class="n">02</div><div><h3>English communication</h3><p>Proposals, scripts, feedback and guidelines written in clear professional English.</p></div></div>
+        <div class="service reveal"><div class="n">03</div><div><h3>Time-zone friendly</h3><p>Video calls scheduled around your working hours, with written updates in between.</p></div></div>
+        <div class="service reveal"><div class="n">04</div><div><h3>Global platform formats</h3><p>Delivery for YouTube, LinkedIn, Instagram, TikTok and websites in every size you need.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="eyebrow reveal">How we work</div>
+      <h2 class="reveal">From brief to launch</h2>
+      <p class="lead reveal">A clear four-step process so every client knows what happens next, and why.</p>
+      <div class="services">
+        <div class="service reveal"><div class="n">01</div><div><h3>Discover</h3><p>We learn the business, the audience and the goals before a single line is drawn.</p></div></div>
+        <div class="service reveal"><div class="n">02</div><div><h3>Strategize</h3><p>Positioning, concept and a clear creative direction agreed with you.</p></div></div>
+        <div class="service reveal"><div class="n">03</div><div><h3>Create</h3><p>Identity, motion and video built by specialists, reviewed at every milestone.</p></div></div>
+        <div class="service reveal"><div class="n">04</div><div><h3>Deliver &amp; grow</h3><p>Final files, brand guidelines and support to keep your content consistent.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="reveal">
+        <div class="portrait reveal"><img loading="lazy" decoding="async" src="images/img-15.webp" alt="Samudra Biswas"></div>
+        <div class="eyebrow">About</div>
+        <h2>About GraphiEmote</h2>
+        <p>GraphiEmote is a creative studio built on the idea that good design should make people feel something. We are based in Khulna, Bangladesh, and work with international clients every day. For more than eight years we have helped businesses build brand identity, visual communication and video.</p>
+        <p>Our team combines brand strategy, design, motion and education, so every project is clear in its purpose and built to last.</p>
+      </div>
+      <div class="facts">
+        <div class="fact reveal"><strong>Brand &amp; motion studio</strong><span>Identity, motion graphics, video production, 2D animation</span></div>
+        <div class="fact reveal"><strong>Led by Samudra Biswas</strong><span>Founder &amp; Creative Director. Visualizing feeling.</span></div>
+        <div class="fact reveal"><strong>Based in Khulna, Bangladesh</strong><span>Working remotely with clients worldwide</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="wrap">
+      <div class="eyebrow reveal">Achievements</div>
+      <h2 class="reveal">Training, teaching &amp; certificates</h2>
+      <p class="lead reveal">Trainings I have completed, classes I have taught, and the work experience behind my design practice.</p>
+
+      <div class="ach-label eyebrow reveal">Teaching &amp; training</div>
+      <div class="ach-photos">
+        <button class="ach-photo ach-wide reveal" type="button" style="--r:1.7743" aria-label="Open training photo 7"><img src="images/img-16.webp" alt="Graphic design training session 7" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.7778" aria-label="Open training photo 1"><img src="images/img-17.webp" alt="Graphic design training session 1" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.3333" aria-label="Open training photo 2"><img src="images/img-18.webp" alt="Graphic design training session 2" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.3333" aria-label="Open training photo 3"><img src="images/img-19.webp" alt="Graphic design training session 3" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.7778" aria-label="Open training photo 4"><img src="images/img-20.webp" alt="Graphic design training session 4" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.3333" aria-label="Open training photo 5"><img src="images/img-21.webp" alt="Graphic design training session 5" loading="lazy"></button>
+        <button class="ach-photo reveal" type="button" style="--r:1.3333" aria-label="Open training photo 6"><img src="images/img-22.webp" alt="Graphic design training session 6" loading="lazy"></button>
+      </div>
+
+      <div class="ach-label eyebrow reveal">Certificates &amp; experience letters</div>
+      <div class="ach-docs">
+        <button class="ach-doc reveal" type="button" aria-label="Open Certificate in Graphic Design"><span class="ach-tag">Certificate</span><span class="ach-thumb"><img src="images/img-23.webp" alt="Certificate in Graphic Design" loading="lazy"></span><span class="ach-title">Certificate in Graphic Design</span><span class="ach-sub">SEIP · JCF Technical Institute, Jashore · 2023</span></button>
+        <button class="ach-doc reveal" type="button" aria-label="Open Experience Letter: Graphic Designer"><span class="ach-tag">Experience</span><span class="ach-thumb"><img src="images/img-24.webp" alt="Experience Letter: Graphic Designer" loading="lazy"></span><span class="ach-title">Experience Letter: Graphic Designer</span><span class="ach-sub">DIGITX Inspiring Innovation · 2023–2024</span></button>
+        <button class="ach-doc reveal" type="button" aria-label="Open Experience Letter: Academic Councillor"><span class="ach-tag">Experience</span><span class="ach-thumb"><img src="images/img-25.webp" alt="Experience Letter: Academic Councillor" loading="lazy"></span><span class="ach-title">Experience Letter: Academic Councillor</span><span class="ach-sub">Shikho · 2024–2025</span></button>
+        <button class="ach-doc reveal" type="button" aria-label="Open Experience Letter: Graphic Design Trainer"><span class="ach-tag">Experience</span><span class="ach-thumb"><img src="images/img-26.webp" alt="Experience Letter: Graphic Design Trainer" loading="lazy"></span><span class="ach-title">Experience Letter: Graphic Design Trainer</span><span class="ach-sub">Hunger Free World Computer Center · 2026</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="soft">
+    <div class="deco" aria-hidden="true">
+      <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      <svg class="wave" viewBox="0 0 1200 300" preserveAspectRatio="none"><path pathLength="1" d="M0 180 C 200 60, 400 280, 600 170 S 1000 60, 1200 170" fill="none" stroke="#7c4dff" stroke-opacity=".35" stroke-width="2"/></svg>
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+        <div class="wrap">
+      <div class="eyebrow reveal">Contact</div>
+      <h2 class="reveal">Start a project with GraphiEmote</h2>
+      <p class="lead reveal">Have a project in mind? Send a message and I'll get back to you.</p>
+      <div class="email-big reveal"><a href="mailto:graphiemote@gmail.com">graphiemote@gmail.com</a></div>
+      <div class="contact-links reveal">
+        <a href="https://wa.me/8801889669133" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21l1.3-4.1A9 9 0 1 1 7.4 19.7z"/><path d="M9 10c0 3 2.5 5.5 5.5 5.5l1-1.3-2-1-.9.9c-1-.4-2-1.4-2.4-2.4l.9-.9-1-2z" fill="currentColor"/></svg>WhatsApp Business: 01889669133</a>
+        <a href="https://www.behance.net/samudrabiswas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h6.5c3 0 4.5 1.5 4.5 4 0 1.6-.8 2.7-2 3.2 1.8.5 2.8 1.9 2.8 3.8 0 2.8-2 4-4.9 4H3zM6 10.5h3c1.2 0 1.8-.5 1.8-1.5S10.2 7.5 9 7.5H6zm0 6.5h3.3c1.4 0 2.1-.6 2.1-1.7 0-1.1-.7-1.8-2.1-1.8H6zM15 6h6v1.5h-6zM16.3 16.2c.4 1.2 1.6 1.8 2.8 1.8 1 0 1.8-.4 2.3-1h2.2c-.9 2.5-3 3.2-4.5 3.2-2.6 0-4.5-1.6-4.5-4.6 0-2.8 1.8-4.6 4.4-4.6 2.7 0 4.3 1.9 4.2 5zm4.9-1.6c-.2-1-1-1.8-2.4-1.8-1.2 0-2 .7-2.3 1.8z"/></svg>Behance</a>
+        <a href="https://www.linkedin.com/in/samudra-biswas/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 6 3zM10 9h3.8v1.7c.5-1 1.9-2 3.9-2 4.1 0 4.9 2.6 4.9 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>LinkedIn</a>
+        <a href="https://www.facebook.com/GraphiEmote/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.2c0-.9.3-1.5 1.6-1.5H18V1.1C17.6 1 16.4 1 15.1 1 12.4 1 10.5 2.6 10.5 5.6V8H7.5v3.8h3V23H14V11.8h3.3L17.8 8z"/></svg>Facebook</a>
+        <a href="https://www.instagram.com/graphi_emote/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><img loading="lazy" decoding="async" class="footer-logo" src="images/img-27.webp" alt="">&copy; 2026 GraphiEmote. Visualizing feeling.</span>
+    <span>Full-service creative agency · Khulna, Bangladesh</span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  document.querySelectorAll('.grid, .services, .facts').forEach((group) => {
+    [...group.children].forEach((child, i) => { child.style.transitionDelay = (i * 90) + 'ms'; });
+  });
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('[data-zoom]').forEach((el) => {
+    el.addEventListener('click', () => { lbImg.src = el.querySelector('img').src; lb.classList.add('open'); });
+  });
+  const closeLb = () => { lb.classList.remove('open'); };
+  lb.addEventListener('click', closeLb);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+</script>
+<div class="lightbox" id="lightbox" aria-hidden="true"><button class="lb-close" type="button" aria-label="Close">&times;</button><img loading="lazy" decoding="async" alt=""></div>
+
+<div class="zoom-lb" id="zoom-lb" role="dialog" aria-modal="true" aria-label="Preview" hidden>
+  <button class="zoom-close" type="button" aria-label="Close">&times;</button>
+  <img loading="lazy" decoding="async" id="zoom-img" alt="">
+</div>
+<script>
+  (function () {
+    const lb = document.getElementById('zoom-lb');
+    const img = document.getElementById('zoom-img');
+    function open(src, alt) { img.src = src; img.alt = alt || ''; lb.hidden = false; document.body.style.overflow = 'hidden'; }
+    function close() { lb.hidden = true; img.removeAttribute('src'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.ach-photo, .ach-doc').forEach((btn) => {
+      btn.addEventListener('click', () => { const el = btn.querySelector('img'); open(el.src, el.alt); });
+    });
+    lb.addEventListener('click', (e) => { if (e.target !== img) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) close(); });
+  })();
+</script>
+
+
+<script>
+  (function () {
+    const grid = document.querySelector('.ach-photos');
+    if (!grid) return;
+    const items = Array.from(grid.querySelectorAll('.ach-photo'));
+    function layout() {
+      const W = grid.clientWidth;
+      const mobile = W <= 760;
+      const target = mobile ? 150 : (W <= 1100 ? 200 : 240);
+      const gap = mobile ? 8 : 14;
+      const rows = [];
+      let row = [], sumR = 0;
+      items.forEach((el) => {
+        const r = parseFloat(el.style.getPropertyValue('--r')) || 1.33;
+        row.push({ el, r }); sumR += r;
+        const H = (W - gap * (row.length - 1)) / sumR;
+        if (H <= target) { rows.push({ row, H }); row = []; sumR = 0; }
+      });
+      if (row.length) rows.push({ row, H: (W - gap * (row.length - 1)) / sumR });
+      grid.innerHTML = '';
+      grid.classList.add('js-justified');
+      rows.forEach(({ row, H }) => {
+        const line = document.createElement('div');
+        line.className = 'ach-row';
+        line.style.gap = gap + 'px';
+        row.forEach(({ el, r }) => {
+          el.style.width = (r * H) + 'px';
+          el.style.height = H + 'px';
+          line.appendChild(el);
+        });
+        grid.appendChild(line);
+      });
+    }
+    let t;
+    layout();
+    window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(layout, 120); });
+  })();
+</script>
+
+</body>
+</html>
