@@ -1,16 +1,28 @@
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
+# AI search and answer engines
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: PerplexityBot
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: PerplexityBot
+# Search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI model training crawler: separate from ChatGPT Search
+User-agent: GPTBot
 Allow: /
 
 User-agent: Google-Extended
